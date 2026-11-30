@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-11-30T18:55:00.000+07:00",
-  "last_run_date_thai": "30/11/2026 18:55:00",
-  "total_checks": 20785,
-  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + glo + lotterychecks",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 32 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 32 รายการ รอผลจากแหล่งข้อมูล 2 รายการ รอหลักฐานแหล่งที่สอง 20 รายการ",
-  "active_sources_count": 4,
+  "last_run_timestamp": "2026-11-30T19:00:00.000+07:00",
+  "last_run_date_thai": "30/11/2026 19:00:00",
+  "total_checks": 20786,
+  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + lotterychecks",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 32 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 32 รายการ รอผลจากแหล่งข้อมูล 2 รายการ แหล่งข้อมูลขัดข้อง 2 คำขอ รอหลักฐานแหล่งที่สอง 20 รายการ",
+  "active_sources_count": 3,
   "latest_draw_detected": "30.11.2026",
   "notifications_sent_today": 0,
   "notification_failures": 32,
   "recent_logs": [
+    {
+      "timestamp": "2026-11-30T19:00:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 32 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 32 รายการ รอผลจากแหล่งข้อมูล 2 รายการ แหล่งข้อมูลขัดข้อง 2 คำขอ รอหลักฐานแหล่งที่สอง 20 รายการ"
+    },
     {
       "timestamp": "2026-11-30T18:55:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-11-30T17:25:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 28 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 28 รายการ รอผลจากแหล่งข้อมูล 4 รายการ รอหลักฐานแหล่งที่สอง 17 รายการ"
-    },
-    {
-      "timestamp": "2026-11-30T17:20:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 28 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 28 รายการ รอผลจากแหล่งข้อมูล 4 รายการ รอหลักฐานแหล่งที่สอง 17 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
@@ -129,7 +129,20 @@
         "status": 404
       }
     ],
-    "errors": []
+    "errors": [
+      {
+        "source": "glo",
+        "lottery": "สลากกินแบ่งรัฐบาล",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks ลาวพัฒนา",
+        "lottery": "ลาวพัฒนา",
+        "status": null,
+        "reason": "timeout"
+      }
+    ]
   },
   "active_uncertain_deliveries": 0,
   "old_uncertain_deliveries": 0,
@@ -148,6 +161,18 @@
     "disabled_sources": 0,
     "last_sync": null
   },
-  "degraded_sources": [],
-  "source_backoff": {}
+  "degraded_sources": [
+    "glo",
+    "LotteryChecks ลาวพัฒนา"
+  ],
+  "source_backoff": {
+    "glo": {
+      "failures": 1,
+      "until": 0
+    },
+    "LotteryChecks ลาวพัฒนา": {
+      "failures": 1,
+      "until": 0
+    }
+  }
 }
