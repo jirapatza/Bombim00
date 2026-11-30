@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-11-30T14:05:00.000+07:00",
-  "last_run_date_thai": "30/11/2026 14:05:00",
-  "total_checks": 20727,
-  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + lotterychecks + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 16 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 16 รายการ รอผลจากแหล่งข้อมูล 4 รายการ รอหลักฐานแหล่งที่สอง 10 รายการ",
-  "active_sources_count": 4,
+  "last_run_timestamp": "2026-11-30T14:10:00.000+07:00",
+  "last_run_date_thai": "30/11/2026 14:10:00",
+  "total_checks": 20728,
+  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + lotterychecks + glo + LotteryChecks VIP stock",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 19 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 19 รายการ รอผลจากแหล่งข้อมูล 4 รายการ รอหลักฐานแหล่งที่สอง 12 รายการ",
+  "active_sources_count": 5,
   "latest_draw_detected": "30.11.2026",
   "notifications_sent_today": 0,
-  "notification_failures": 16,
+  "notification_failures": 19,
   "recent_logs": [
+    {
+      "timestamp": "2026-11-30T14:10:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 19 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 19 รายการ รอผลจากแหล่งข้อมูล 4 รายการ รอหลักฐานแหล่งที่สอง 12 รายการ"
+    },
     {
       "timestamp": "2026-11-30T14:05:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-11-30T12:25:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 11 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 32 รายการ ค้างส่ง 11 รายการ รอผลจากแหล่งข้อมูล 6 รายการ รอหลักฐานแหล่งที่สอง 6 รายการ"
-    },
-    {
-      "timestamp": "2026-11-30T12:20:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 11 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 31 รายการ ค้างส่ง 11 รายการ รอผลจากแหล่งข้อมูล 6 รายการ รอหลักฐานแหล่งที่สอง 6 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
@@ -120,12 +120,12 @@
     "waiting": [
       {
         "source": "LotteryChecks Lao/Hanoi",
-        "lottery": "ลาวสามัคคี",
+        "lottery": "ฮานอยพัฒนา",
         "status": 404
       },
       {
         "source": "LotteryChecks Lao/Hanoi",
-        "lottery": "ฮานอยพัฒนา",
+        "lottery": "ลาวสามัคคี",
         "status": 404
       },
       {
@@ -146,8 +146,8 @@
   "result_verification": {
     "mode": "shadow",
     "min_sources": 2,
-    "verified": 0,
-    "pending": 10,
+    "verified": 1,
+    "pending": 12,
     "conflicts": 0,
     "unmapped": 0
   },
