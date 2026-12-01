@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-01T19:55:00.000+07:00",
-  "last_run_date_thai": "01/12/2026 19:55:00",
-  "total_checks": 21081,
-  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + lotterychecks + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 36 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 36 รายการ รอผลจากแหล่งข้อมูล 1 รายการ รอหลักฐานแหล่งที่สอง 23 รายการ",
+  "last_run_timestamp": "2026-12-01T20:00:00.000+07:00",
+  "last_run_date_thai": "01/12/2026 20:00:00",
+  "total_checks": 21082,
+  "last_source_used": "ThaiLottoAPI + lotterychecks + LotteryChecks Lao/Hanoi + glo",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 37 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 36 รายการ รอผลจากแหล่งข้อมูล 1 รายการ รอหลักฐานแหล่งที่สอง 23 รายการ",
   "active_sources_count": 4,
   "latest_draw_detected": "2026-12-01",
   "notifications_sent_today": 0,
   "notification_failures": 36,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-01T20:00:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 37 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 36 รายการ รอผลจากแหล่งข้อมูล 1 รายการ รอหลักฐานแหล่งที่สอง 23 รายการ"
+    },
     {
       "timestamp": "2026-12-01T19:55:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-12-01T18:25:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 33 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 33 รายการ รอผลจากแหล่งข้อมูล 3 รายการ รอหลักฐานแหล่งที่สอง 20 รายการ"
-    },
-    {
-      "timestamp": "2026-12-01T18:20:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 33 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 33 รายการ รอผลจากแหล่งข้อมูล 3 รายการ รอหลักฐานแหล่งที่สอง 20 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
@@ -134,7 +134,7 @@
     "verified": 1,
     "pending": 23,
     "conflicts": 0,
-    "unmapped": 0
+    "unmapped": 1
   },
   "coda_control": {
     "configured": false,
