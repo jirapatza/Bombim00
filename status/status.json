@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-01T22:50:00.000+07:00",
-  "last_run_date_thai": "01/12/2026 22:50:00",
-  "total_checks": 21116,
-  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + lotterychecks + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 46 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 44 รายการ แหล่งข้อมูลขัดข้อง 1 คำขอ รอหลักฐานแหล่งที่สอง 23 รายการ",
-  "active_sources_count": 4,
+  "last_run_timestamp": "2026-12-01T22:55:00.000+07:00",
+  "last_run_date_thai": "01/12/2026 22:55:00",
+  "total_checks": 21117,
+  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + lotterychecks + glo + LotteryChecks VIP stock",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 47 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 45 รายการ รอหลักฐานแหล่งที่สอง 25 รายการ",
+  "active_sources_count": 5,
   "latest_draw_detected": "2026-12-01",
   "notifications_sent_today": 0,
-  "notification_failures": 44,
+  "notification_failures": 45,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-01T22:55:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 47 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 45 รายการ รอหลักฐานแหล่งที่สอง 25 รายการ"
+    },
     {
       "timestamp": "2026-12-01T22:50:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-12-01T21:20:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 41 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 39 รายการ รอผลจากแหล่งข้อมูล 2 รายการ รอหลักฐานแหล่งที่สอง 24 รายการ"
-    },
-    {
-      "timestamp": "2026-12-01T21:15:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 41 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 39 รายการ รอผลจากแหล่งข้อมูล 2 รายการ แหล่งข้อมูลขัดข้อง 3 คำขอ รอหลักฐานแหล่งที่สอง 23 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
@@ -118,14 +118,7 @@
   "schedule_alert_failures": 35,
   "source_checks": {
     "waiting": [],
-    "errors": [
-      {
-        "source": "LotteryChecks Lao/Hanoi",
-        "lottery": "ลาวสามัคคี",
-        "status": null,
-        "reason": "timeout"
-      }
-    ]
+    "errors": []
   },
   "active_uncertain_deliveries": 0,
   "old_uncertain_deliveries": 0,
@@ -133,7 +126,7 @@
     "mode": "shadow",
     "min_sources": 2,
     "verified": 1,
-    "pending": 23,
+    "pending": 25,
     "conflicts": 0,
     "unmapped": 2
   },
@@ -144,13 +137,6 @@
     "disabled_sources": 0,
     "last_sync": null
   },
-  "degraded_sources": [
-    "LotteryChecks Lao/Hanoi"
-  ],
-  "source_backoff": {
-    "LotteryChecks Lao/Hanoi": {
-      "failures": 1,
-      "until": 0
-    }
-  }
+  "degraded_sources": [],
+  "source_backoff": {}
 }
