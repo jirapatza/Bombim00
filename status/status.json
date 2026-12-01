@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-01T16:40:00.000+07:00",
-  "last_run_date_thai": "01/12/2026 16:40:00",
-  "total_checks": 21042,
-  "last_source_used": "ThaiLottoAPI + lotterychecks + LotteryChecks Lao/Hanoi + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 28 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 28 รายการ รอผลจากแหล่งข้อมูล 2 รายการ รอหลักฐานแหล่งที่สอง 16 รายการ",
+  "last_run_timestamp": "2026-12-01T16:45:00.000+07:00",
+  "last_run_date_thai": "01/12/2026 16:45:00",
+  "total_checks": 21043,
+  "last_source_used": "ThaiLottoAPI + lotterychecks + LotteryChecks Lao/Hanoi + ผลหวย.com stock groups",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 29 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 29 รายการ รอผลจากแหล่งข้อมูล 2 รายการ แหล่งข้อมูลขัดข้อง 1 คำขอ รอหลักฐานแหล่งที่สอง 18 รายการ",
   "active_sources_count": 4,
   "latest_draw_detected": "2026-12-01",
   "notifications_sent_today": 0,
-  "notification_failures": 28,
+  "notification_failures": 29,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-01T16:45:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 29 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 29 รายการ รอผลจากแหล่งข้อมูล 2 รายการ แหล่งข้อมูลขัดข้อง 1 คำขอ รอหลักฐานแหล่งที่สอง 18 รายการ"
+    },
     {
       "timestamp": "2026-12-01T16:40:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-12-01T15:10:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 22 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 22 รายการ รอผลจากแหล่งข้อมูล 3 รายการ รอหลักฐานแหล่งที่สอง 14 รายการ"
-    },
-    {
-      "timestamp": "2026-12-01T15:05:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 22 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 22 รายการ รอผลจากแหล่งข้อมูล 3 รายการ รอหลักฐานแหล่งที่สอง 14 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
@@ -129,7 +129,14 @@
         "status": 404
       }
     ],
-    "errors": []
+    "errors": [
+      {
+        "source": "glo",
+        "lottery": "สลากกินแบ่งรัฐบาล",
+        "status": 503,
+        "reason": "http"
+      }
+    ]
   },
   "active_uncertain_deliveries": 0,
   "old_uncertain_deliveries": 0,
@@ -137,7 +144,7 @@
     "mode": "shadow",
     "min_sources": 2,
     "verified": 1,
-    "pending": 16,
+    "pending": 18,
     "conflicts": 0,
     "unmapped": 0
   },
@@ -148,6 +155,13 @@
     "disabled_sources": 0,
     "last_sync": null
   },
-  "degraded_sources": [],
-  "source_backoff": {}
+  "degraded_sources": [
+    "glo"
+  ],
+  "source_backoff": {
+    "glo": {
+      "failures": 1,
+      "until": 0
+    }
+  }
 }
