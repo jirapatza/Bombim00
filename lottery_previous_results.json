@@ -13,7 +13,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-01T03:35:52.630Z",
+    "เวลาที่ตรวจพบ": "2026-12-01T03:40:52.673Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "nikkei_morning",
@@ -40,7 +40,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-01T03:35:52.630Z",
+    "เวลาที่ตรวจพบ": "2026-12-01T03:40:52.673Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "lotterychecks",
     "catalog_id": "hanoi_asean",
@@ -67,10 +67,37 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-01T03:35:52.630Z",
+    "เวลาที่ตรวจพบ": "2026-12-01T03:40:52.673Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "lotterychecks",
     "catalog_id": "lao_tv",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "จีนรอบเช้า",
+    "หวย": "china_morning",
+    "หมวดหวย": "foreign_stock",
+    "งวดวันที่": "1 ธันวาคม 2569",
+    "วันที่จัดรูปแบบ": "2026-12-01",
+    "รางวัลที่_1": "122",
+    "เลขบน_3_ตัว": "122",
+    "เลขล่าง_2_ตัว": "52",
+    "เลขท้าย_2_ตัว": "52",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-01T03:40:52.673Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "china_morning",
     "verification_status": "waiting_for_evidence",
     "verification_sources": [
       "lotterychecks"
