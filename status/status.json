@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-02T22:30:00.000+07:00",
-  "last_run_date_thai": "02/12/2026 22:30:00",
-  "total_checks": 21398,
-  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + lotterychecks + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 42 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 40 รายการ รอผลจากแหล่งข้อมูล 1 รายการ รอหลักฐานแหล่งที่สอง 23 รายการ",
+  "last_run_timestamp": "2026-12-02T22:35:00.000+07:00",
+  "last_run_date_thai": "02/12/2026 22:35:00",
+  "total_checks": 21399,
+  "last_source_used": "ThaiLottoAPI + lotterychecks + LotteryChecks Lao/Hanoi + glo",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 43 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 41 รายการ รอหลักฐานแหล่งที่สอง 24 รายการ",
   "active_sources_count": 4,
   "latest_draw_detected": "02.12.2026",
   "notifications_sent_today": 0,
-  "notification_failures": 40,
+  "notification_failures": 41,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-02T22:35:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 43 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 41 รายการ รอหลักฐานแหล่งที่สอง 24 รายการ"
+    },
     {
       "timestamp": "2026-12-02T22:30:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-12-02T21:00:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 36 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 34 รายการ รอผลจากแหล่งข้อมูล 2 รายการ รอหลักฐานแหล่งที่สอง 22 รายการ"
-    },
-    {
-      "timestamp": "2026-12-02T20:55:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 36 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 34 รายการ รอผลจากแหล่งข้อมูล 2 รายการ รอหลักฐานแหล่งที่สอง 22 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
@@ -117,13 +117,7 @@
   "schedule_alerts_sent_today": 0,
   "schedule_alert_failures": 35,
   "source_checks": {
-    "waiting": [
-      {
-        "source": "LotteryChecks Lao/Hanoi",
-        "lottery": "ฮานอย EXTRA",
-        "status": 404
-      }
-    ],
+    "waiting": [],
     "errors": []
   },
   "active_uncertain_deliveries": 0,
@@ -132,7 +126,7 @@
     "mode": "shadow",
     "min_sources": 2,
     "verified": 0,
-    "pending": 23,
+    "pending": 24,
     "conflicts": 0,
     "unmapped": 2
   },
