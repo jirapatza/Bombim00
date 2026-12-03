@@ -1,8 +1,8 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-04T01:15:00.000+07:00",
-  "last_run_date_thai": "04/12/2026 01:15:00",
-  "total_checks": 21719,
+  "last_run_timestamp": "2026-12-04T01:20:00.000+07:00",
+  "last_run_date_thai": "04/12/2026 01:20:00",
+  "total_checks": 21720,
   "last_source_used": "ThaiLottoAPI + lotterychecks + glo",
   "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 4 รายการ รอผลจากแหล่งข้อมูล 9 รายการ ยังไม่พบผลสด",
   "active_sources_count": 3,
@@ -10,6 +10,11 @@
   "notifications_sent_today": 0,
   "notification_failures": 0,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-04T01:20:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 4 รายการ รอผลจากแหล่งข้อมูล 9 รายการ ยังไม่พบผลสด"
+    },
     {
       "timestamp": "2026-12-04T01:15:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-12-03T23:45:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 47 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 45 รายการ รอหลักฐานแหล่งที่สอง 24 รายการ"
-    },
-    {
-      "timestamp": "2026-12-03T23:40:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 46 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 35 รายการ ค้างส่ง 44 รายการ รอหลักฐานแหล่งที่สอง 23 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
