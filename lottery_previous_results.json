@@ -1,194 +1,5 @@
 [
   {
-    "ชื่อหวย": "ฮานอยอาเซียน",
-    "หวย": "hanoi_asean",
-    "หมวดหวย": "hanoi",
-    "งวดวันที่": "2026-12-04",
-    "วันที่จัดรูปแบบ": "2026-12-04",
-    "รางวัลที่_1": "031",
-    "เลขบน_3_ตัว": "031",
-    "เลขล่าง_2_ตัว": "50",
-    "เลขท้าย_2_ตัว": "50",
-    "เลขหน้า_3_ตัว": [],
-    "เลขท้าย_3_ตัว": [],
-    "รางวัลข้างเคียงรางวัลที่_1": [],
-    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:50:52.556Z",
-    "สถานะการแจ้งเตือน": "failed",
-    "source_family": "lotterychecks",
-    "catalog_id": "hanoi_asean",
-    "verification_status": "waiting_for_evidence",
-    "verification_sources": [
-      "lotterychecks"
-    ],
-    "verification_source_count": 1,
-    "notification_channels": {
-      "browser_push": "failed"
-    }
-  },
-  {
-    "ชื่อหวย": "ฮานอย HD",
-    "หวย": "hanoi_hd",
-    "หมวดหวย": "hanoi",
-    "งวดวันที่": "2026-12-04",
-    "วันที่จัดรูปแบบ": "2026-12-04",
-    "รางวัลที่_1": "416",
-    "เลขบน_3_ตัว": "416",
-    "เลขล่าง_2_ตัว": "67",
-    "เลขท้าย_2_ตัว": "67",
-    "เลขหน้า_3_ตัว": [],
-    "เลขท้าย_3_ตัว": [],
-    "รางวัลข้างเคียงรางวัลที่_1": [],
-    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:50:52.556Z",
-    "สถานะการแจ้งเตือน": "failed",
-    "source_family": "lotterychecks",
-    "catalog_id": "hanoi_hd",
-    "verification_status": "waiting_for_evidence",
-    "verification_sources": [
-      "lotterychecks"
-    ],
-    "verification_source_count": 1,
-    "notification_channels": {
-      "browser_push": "failed"
-    }
-  },
-  {
-    "ชื่อหวย": "ฮานอย STAR",
-    "หวย": "hanoi_star",
-    "หมวดหวย": "hanoi",
-    "งวดวันที่": "2026-12-04",
-    "วันที่จัดรูปแบบ": "2026-12-04",
-    "รางวัลที่_1": "201",
-    "เลขบน_3_ตัว": "201",
-    "เลขล่าง_2_ตัว": "77",
-    "เลขท้าย_2_ตัว": "77",
-    "เลขหน้า_3_ตัว": [],
-    "เลขท้าย_3_ตัว": [],
-    "รางวัลข้างเคียงรางวัลที่_1": [],
-    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:50:52.556Z",
-    "สถานะการแจ้งเตือน": "failed",
-    "source_family": "lotterychecks",
-    "catalog_id": "hanoi_star",
-    "verification_status": "waiting_for_evidence",
-    "verification_sources": [
-      "lotterychecks"
-    ],
-    "verification_source_count": 1,
-    "notification_channels": {
-      "browser_push": "failed"
-    }
-  },
-  {
-    "ชื่อหวย": "ฮานอย TV",
-    "หวย": "hanoi_tv",
-    "หมวดหวย": "hanoi",
-    "งวดวันที่": "2026-12-04",
-    "วันที่จัดรูปแบบ": "2026-12-04",
-    "รางวัลที่_1": "761",
-    "เลขบน_3_ตัว": "761",
-    "เลขล่าง_2_ตัว": "45",
-    "เลขท้าย_2_ตัว": "45",
-    "เลขหน้า_3_ตัว": [],
-    "เลขท้าย_3_ตัว": [],
-    "รางวัลข้างเคียงรางวัลที่_1": [],
-    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:50:52.556Z",
-    "สถานะการแจ้งเตือน": "failed",
-    "source_family": "lotterychecks",
-    "catalog_id": "hanoi_tv",
-    "verification_status": "waiting_for_evidence",
-    "verification_sources": [
-      "lotterychecks"
-    ],
-    "verification_source_count": 1,
-    "notification_channels": {
-      "browser_push": "failed"
-    }
-  },
-  {
-    "ชื่อหวย": "ลาว TV",
-    "หวย": "lao_tv",
-    "หมวดหวย": "lao",
-    "งวดวันที่": "2026-12-04",
-    "วันที่จัดรูปแบบ": "2026-12-04",
-    "รางวัลที่_1": "290",
-    "เลขบน_3_ตัว": "290",
-    "เลขล่าง_2_ตัว": "22",
-    "เลขท้าย_2_ตัว": "22",
-    "เลขหน้า_3_ตัว": [],
-    "เลขท้าย_3_ตัว": [],
-    "รางวัลข้างเคียงรางวัลที่_1": [],
-    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:50:52.556Z",
-    "สถานะการแจ้งเตือน": "failed",
-    "source_family": "lotterychecks",
-    "catalog_id": "lao_tv",
-    "verification_status": "waiting_for_evidence",
-    "verification_sources": [
-      "lotterychecks"
-    ],
-    "verification_source_count": 1,
-    "notification_channels": {
-      "browser_push": "failed"
-    }
-  },
-  {
-    "ชื่อหวย": "ลาว HD",
-    "หวย": "lao_hd",
-    "หมวดหวย": "lao",
-    "งวดวันที่": "2026-12-04",
-    "วันที่จัดรูปแบบ": "2026-12-04",
-    "รางวัลที่_1": "900",
-    "เลขบน_3_ตัว": "900",
-    "เลขล่าง_2_ตัว": "82",
-    "เลขท้าย_2_ตัว": "82",
-    "เลขหน้า_3_ตัว": [],
-    "เลขท้าย_3_ตัว": [],
-    "รางวัลข้างเคียงรางวัลที่_1": [],
-    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:50:52.556Z",
-    "สถานะการแจ้งเตือน": "failed",
-    "source_family": "lotterychecks",
-    "catalog_id": "lao_hd",
-    "verification_status": "waiting_for_evidence",
-    "verification_sources": [
-      "lotterychecks"
-    ],
-    "verification_source_count": 1,
-    "notification_channels": {
-      "browser_push": "failed"
-    }
-  },
-  {
-    "ชื่อหวย": "ลาว STAR",
-    "หวย": "lao_star",
-    "หมวดหวย": "lao",
-    "งวดวันที่": "2026-12-04",
-    "วันที่จัดรูปแบบ": "2026-12-04",
-    "รางวัลที่_1": "213",
-    "เลขบน_3_ตัว": "213",
-    "เลขล่าง_2_ตัว": "07",
-    "เลขท้าย_2_ตัว": "07",
-    "เลขหน้า_3_ตัว": [],
-    "เลขท้าย_3_ตัว": [],
-    "รางวัลข้างเคียงรางวัลที่_1": [],
-    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:50:52.556Z",
-    "สถานะการแจ้งเตือน": "failed",
-    "source_family": "lotterychecks",
-    "catalog_id": "lao_star",
-    "verification_status": "waiting_for_evidence",
-    "verification_sources": [
-      "lotterychecks"
-    ],
-    "verification_source_count": 1,
-    "notification_channels": {
-      "browser_push": "failed"
-    }
-  },
-  {
     "ชื่อหวย": "นิเคอิรอบเช้า",
     "หวย": "nikkei_morning",
     "หมวดหวย": "foreign_stock",
@@ -202,7 +13,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "nikkei_morning",
@@ -229,7 +40,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "nikkei_afternoon",
@@ -256,7 +67,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "china_morning",
@@ -283,7 +94,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "china_afternoon",
@@ -310,7 +121,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "hangseng_morning",
@@ -337,7 +148,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "hangseng_afternoon",
@@ -364,7 +175,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "taiwan",
@@ -391,7 +202,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "korea",
@@ -418,13 +229,202 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-04T09:45:52.582Z",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "singapore",
     "verification_status": "waiting_for_evidence",
     "verification_sources": [
       "thailottoapi"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "ฮานอยอาเซียน",
+    "หวย": "hanoi_asean",
+    "หมวดหวย": "hanoi",
+    "งวดวันที่": "2026-12-04",
+    "วันที่จัดรูปแบบ": "2026-12-04",
+    "รางวัลที่_1": "031",
+    "เลขบน_3_ตัว": "031",
+    "เลขล่าง_2_ตัว": "50",
+    "เลขท้าย_2_ตัว": "50",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "hanoi_asean",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "ฮานอย HD",
+    "หวย": "hanoi_hd",
+    "หมวดหวย": "hanoi",
+    "งวดวันที่": "2026-12-04",
+    "วันที่จัดรูปแบบ": "2026-12-04",
+    "รางวัลที่_1": "416",
+    "เลขบน_3_ตัว": "416",
+    "เลขล่าง_2_ตัว": "67",
+    "เลขท้าย_2_ตัว": "67",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "hanoi_hd",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "ฮานอย STAR",
+    "หวย": "hanoi_star",
+    "หมวดหวย": "hanoi",
+    "งวดวันที่": "2026-12-04",
+    "วันที่จัดรูปแบบ": "2026-12-04",
+    "รางวัลที่_1": "201",
+    "เลขบน_3_ตัว": "201",
+    "เลขล่าง_2_ตัว": "77",
+    "เลขท้าย_2_ตัว": "77",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "hanoi_star",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "ฮานอย TV",
+    "หวย": "hanoi_tv",
+    "หมวดหวย": "hanoi",
+    "งวดวันที่": "2026-12-04",
+    "วันที่จัดรูปแบบ": "2026-12-04",
+    "รางวัลที่_1": "761",
+    "เลขบน_3_ตัว": "761",
+    "เลขล่าง_2_ตัว": "45",
+    "เลขท้าย_2_ตัว": "45",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "hanoi_tv",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "ลาว TV",
+    "หวย": "lao_tv",
+    "หมวดหวย": "lao",
+    "งวดวันที่": "2026-12-04",
+    "วันที่จัดรูปแบบ": "2026-12-04",
+    "รางวัลที่_1": "290",
+    "เลขบน_3_ตัว": "290",
+    "เลขล่าง_2_ตัว": "22",
+    "เลขท้าย_2_ตัว": "22",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "lao_tv",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "ลาว HD",
+    "หวย": "lao_hd",
+    "หมวดหวย": "lao",
+    "งวดวันที่": "2026-12-04",
+    "วันที่จัดรูปแบบ": "2026-12-04",
+    "รางวัลที่_1": "900",
+    "เลขบน_3_ตัว": "900",
+    "เลขล่าง_2_ตัว": "82",
+    "เลขท้าย_2_ตัว": "82",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "lao_hd",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "ลาว STAR",
+    "หวย": "lao_star",
+    "หมวดหวย": "lao",
+    "งวดวันที่": "2026-12-04",
+    "วันที่จัดรูปแบบ": "2026-12-04",
+    "รางวัลที่_1": "213",
+    "เลขบน_3_ตัว": "213",
+    "เลขล่าง_2_ตัว": "07",
+    "เลขท้าย_2_ตัว": "07",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-04T09:55:52.594Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "lao_star",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
     ],
     "verification_source_count": 1,
     "notification_channels": {
