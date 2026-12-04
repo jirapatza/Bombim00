@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-05T01:20:00.000+07:00",
-  "last_run_date_thai": "05/12/2026 01:20:00",
-  "total_checks": 22008,
+  "last_run_timestamp": "2026-12-05T01:25:00.000+07:00",
+  "last_run_date_thai": "05/12/2026 01:25:00",
+  "total_checks": 22009,
   "last_source_used": "ThaiLottoAPI + lotterychecks + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 3 รายการ รอผลจากแหล่งข้อมูล 9 รายการ ยังไม่พบผลสด",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 4 รายการ รอผลจากแหล่งข้อมูล 9 รายการ ยังไม่พบผลสด",
   "active_sources_count": 3,
   "latest_draw_detected": "04.12.2026",
   "notifications_sent_today": 0,
   "notification_failures": 0,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-05T01:25:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 4 รายการ รอผลจากแหล่งข้อมูล 9 รายการ ยังไม่พบผลสด"
+    },
     {
       "timestamp": "2026-12-05T01:20:00.000+07:00",
       "level": "WARNING",
@@ -104,20 +109,20 @@
       "timestamp": "2026-12-04T23:50:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 45 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 44 รายการ รอหลักฐานแหล่งที่สอง 23 รายการ"
-    },
-    {
-      "timestamp": "2026-12-04T23:45:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 45 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 44 รายการ รอหลักฐานแหล่งที่สอง 23 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
   "checker_mode": "cloudflare",
   "poll_interval_seconds": 300,
   "schedule_alerts_sent_today": 0,
-  "schedule_alert_failures": 3,
+  "schedule_alert_failures": 4,
   "source_checks": {
     "waiting": [
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ลาวสามัคคี",
+        "status": 404
+      },
       {
         "source": "LotteryChecks Lao/Hanoi",
         "lottery": "ฮานอยพัฒนา",
@@ -135,11 +140,6 @@
       },
       {
         "source": "LotteryChecks Lao/Hanoi",
-        "lottery": "ลาวสามัคคี",
-        "status": 404
-      },
-      {
-        "source": "LotteryChecks Lao/Hanoi",
         "lottery": "ฮานอย STAR",
         "status": 404
       },
@@ -150,17 +150,17 @@
       },
       {
         "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ลาว STAR",
+        "status": 404
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
         "lottery": "ลาว TV",
         "status": 404
       },
       {
         "source": "LotteryChecks Lao/Hanoi",
         "lottery": "ลาว HD",
-        "status": 404
-      },
-      {
-        "source": "LotteryChecks Lao/Hanoi",
-        "lottery": "ลาว STAR",
         "status": 404
       }
     ],
