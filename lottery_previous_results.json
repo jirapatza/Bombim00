@@ -1,5 +1,32 @@
 [
   {
+    "ชื่อหวย": "ฮานอยอาเซียน",
+    "หวย": "hanoi_asean",
+    "หมวดหวย": "hanoi",
+    "งวดวันที่": "2026-12-05",
+    "วันที่จัดรูปแบบ": "2026-12-05",
+    "รางวัลที่_1": "442",
+    "เลขบน_3_ตัว": "442",
+    "เลขล่าง_2_ตัว": "22",
+    "เลขท้าย_2_ตัว": "22",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-05T02:40:52.529Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "hanoi_asean",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
     "ชื่อหวย": "นิเคอิเช้า VIP",
     "หวย": "nikkei_vip_morning",
     "หมวดหวย": "vip",
