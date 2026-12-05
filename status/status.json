@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-05T19:10:00.000+07:00",
-  "last_run_date_thai": "05/12/2026 19:10:00",
-  "total_checks": 22221,
-  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + glo + lotterychecks",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 16 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 15 รายการ รอผลจากแหล่งข้อมูล 2 รายการ รอหลักฐานแหล่งที่สอง 9 รายการ",
-  "active_sources_count": 4,
+  "last_run_timestamp": "2026-12-05T19:15:00.000+07:00",
+  "last_run_date_thai": "05/12/2026 19:15:00",
+  "total_checks": 22222,
+  "last_source_used": "ThaiLottoAPI + glo + LotteryChecks Lao/Hanoi",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 16 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 15 รายการ รอผลจากแหล่งข้อมูล 1 รายการ แหล่งข้อมูลขัดข้อง 6 คำขอ รอหลักฐานแหล่งที่สอง 7 รายการ",
+  "active_sources_count": 3,
   "latest_draw_detected": "05.12.2026",
   "notifications_sent_today": 0,
   "notification_failures": 15,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-05T19:15:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 16 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 15 รายการ รอผลจากแหล่งข้อมูล 1 รายการ แหล่งข้อมูลขัดข้อง 6 คำขอ รอหลักฐานแหล่งที่สอง 7 รายการ"
+    },
     {
       "timestamp": "2026-12-05T19:10:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-12-05T17:40:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 13 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 13 รายการ รอผลจากแหล่งข้อมูล 2 รายการ รอหลักฐานแหล่งที่สอง 7 รายการ"
-    },
-    {
-      "timestamp": "2026-12-05T17:35:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 13 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 13 รายการ รอผลจากแหล่งข้อมูล 2 รายการ รอหลักฐานแหล่งที่สอง 7 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
@@ -122,14 +122,46 @@
         "source": "LotteryChecks Lao/Hanoi",
         "lottery": "ฮานอยพัฒนา",
         "status": 404
-      },
+      }
+    ],
+    "errors": [
       {
         "source": "LotteryChecks Lao/Hanoi",
         "lottery": "ลาวสามัคคี",
-        "status": 404
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ฮานอยอาเซียน",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ฮานอย HD",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "lotterychecks",
+        "lottery": "สลากกินแบ่งรัฐบาล",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks stock history",
+        "lottery": "รัสเซีย",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks ลาวพัฒนา",
+        "lottery": "ลาวพัฒนา",
+        "status": null,
+        "reason": "timeout"
       }
-    ],
-    "errors": []
+    ]
   },
   "active_uncertain_deliveries": 0,
   "old_uncertain_deliveries": 0,
@@ -137,7 +169,7 @@
     "mode": "shadow",
     "min_sources": 2,
     "verified": 0,
-    "pending": 9,
+    "pending": 7,
     "conflicts": 0,
     "unmapped": 1
   },
@@ -148,6 +180,28 @@
     "disabled_sources": 0,
     "last_sync": null
   },
-  "degraded_sources": [],
-  "source_backoff": {}
+  "degraded_sources": [
+    "LotteryChecks Lao/Hanoi",
+    "lotterychecks",
+    "LotteryChecks stock history",
+    "LotteryChecks ลาวพัฒนา"
+  ],
+  "source_backoff": {
+    "LotteryChecks Lao/Hanoi": {
+      "failures": 1,
+      "until": 0
+    },
+    "lotterychecks": {
+      "failures": 1,
+      "until": 0
+    },
+    "LotteryChecks stock history": {
+      "failures": 1,
+      "until": 0
+    },
+    "LotteryChecks ลาวพัฒนา": {
+      "failures": 1,
+      "until": 0
+    }
+  }
 }
