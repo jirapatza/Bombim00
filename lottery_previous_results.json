@@ -1,5 +1,32 @@
 [
   {
+    "ชื่อหวย": "นิเคอิเช้า VIP",
+    "หวย": "nikkei_vip_morning",
+    "หมวดหวย": "vip",
+    "งวดวันที่": "6 ธันวาคม 2569",
+    "วันที่จัดรูปแบบ": "2026-12-06",
+    "รางวัลที่_1": "705",
+    "เลขบน_3_ตัว": "705",
+    "เลขล่าง_2_ตัว": "95",
+    "เลขท้าย_2_ตัว": "95",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-06T02:15:52.604Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "nikkei_vip_morning",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
     "ชื่อหวย": "ลาว EXTRA",
     "หวย": "lao_extra",
     "หมวดหวย": "lao",
