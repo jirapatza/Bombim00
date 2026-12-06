@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-06T22:10:00.000+07:00",
-  "last_run_date_thai": "06/12/2026 22:10:00",
-  "total_checks": 22545,
-  "last_source_used": "ThaiLottoAPI + lotterychecks + LotteryChecks Lao/Hanoi + glo",
+  "last_run_timestamp": "2026-12-06T22:15:00.000+07:00",
+  "last_run_date_thai": "06/12/2026 22:15:00",
+  "total_checks": 22546,
+  "last_source_used": "ThaiLottoAPI + LotteryChecks Lao/Hanoi + glo + lotterychecks",
   "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 20 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 18 รายการ รอหลักฐานแหล่งที่สอง 12 รายการ",
   "active_sources_count": 4,
   "latest_draw_detected": "06.12.2026",
   "notifications_sent_today": 0,
   "notification_failures": 18,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-06T22:15:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 20 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 18 รายการ รอหลักฐานแหล่งที่สอง 12 รายการ"
+    },
     {
       "timestamp": "2026-12-06T22:10:00.000+07:00",
       "level": "WARNING",
@@ -102,11 +107,6 @@
     },
     {
       "timestamp": "2026-12-06T20:40:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 19 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 17 รายการ รอผลจากแหล่งข้อมูล 1 รายการ รอหลักฐานแหล่งที่สอง 11 รายการ"
-    },
-    {
-      "timestamp": "2026-12-06T20:35:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 19 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 36 รายการ ค้างส่ง 17 รายการ รอผลจากแหล่งข้อมูล 1 รายการ รอหลักฐานแหล่งที่สอง 11 รายการ"
     }
