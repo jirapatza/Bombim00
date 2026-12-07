@@ -13,7 +13,7 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
-    "เวลาที่ตรวจพบ": "2026-12-07T03:05:52.636Z",
+    "เวลาที่ตรวจพบ": "2026-12-07T03:10:52.536Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "thailottoapi",
     "catalog_id": "nikkei_morning",
@@ -40,10 +40,37 @@
     "เลขท้าย_3_ตัว": [],
     "รางวัลข้างเคียงรางวัลที่_1": [],
     "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
-    "เวลาที่ตรวจพบ": "2026-12-07T03:05:52.636Z",
+    "เวลาที่ตรวจพบ": "2026-12-07T03:10:52.536Z",
     "สถานะการแจ้งเตือน": "failed",
     "source_family": "lotterychecks",
     "catalog_id": "hanoi_asean",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "lotterychecks"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
+    "ชื่อหวย": "จีนเช้า VIP",
+    "หวย": "china_vip_morning",
+    "หมวดหวย": "vip",
+    "งวดวันที่": "7 ธันวาคม 2569",
+    "วันที่จัดรูปแบบ": "2026-12-07",
+    "รางวัลที่_1": "638",
+    "เลขบน_3_ตัว": "638",
+    "เลขล่าง_2_ตัว": "92",
+    "เลขท้าย_2_ตัว": "92",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "LotteryChecks (https://lotterychecks.com)",
+    "เวลาที่ตรวจพบ": "2026-12-07T03:10:52.536Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "lotterychecks",
+    "catalog_id": "china_vip_morning",
     "verification_status": "waiting_for_evidence",
     "verification_sources": [
       "lotterychecks"
