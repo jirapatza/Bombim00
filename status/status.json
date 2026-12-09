@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-09T16:25:00.000+07:00",
-  "last_run_date_thai": "09/12/2026 16:25:00",
-  "total_checks": 23329,
+  "last_run_timestamp": "2026-12-09T16:30:00.000+07:00",
+  "last_run_date_thai": "09/12/2026 16:30:00",
+  "total_checks": 23330,
   "last_source_used": "ThaiLottoAPI + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 8 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 59 รายการ ค้างส่ง 8 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 8 รายการ",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 8 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 59 รายการ ค้างส่ง 8 รายการ แหล่งข้อมูลขัดข้อง 2 คำขอ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 8 รายการ",
   "active_sources_count": 2,
   "latest_draw_detected": "09.12.2026",
   "notifications_sent_today": 0,
   "notification_failures": 8,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-09T16:30:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 8 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 59 รายการ ค้างส่ง 8 รายการ แหล่งข้อมูลขัดข้อง 2 คำขอ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 8 รายการ"
+    },
     {
       "timestamp": "2026-12-09T16:25:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-12-09T14:45:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 7 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 49 รายการ ค้างส่ง 7 รายการ แหล่งข้อมูลขัดข้อง 2 คำขอ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 7 รายการ"
-    },
-    {
-      "timestamp": "2026-12-09T14:40:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 7 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 49 รายการ ค้างส่ง 7 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 7 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
@@ -118,7 +118,20 @@
   "schedule_alert_failures": 59,
   "source_checks": {
     "waiting": [],
-    "errors": []
+    "errors": [
+      {
+        "source": "LotteryChecks backfill",
+        "lottery": "ฮานอย EXTRA",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks backfill",
+        "lottery": "ลาวอาเซียน",
+        "status": null,
+        "reason": "timeout"
+      }
+    ]
   },
   "active_uncertain_deliveries": 0,
   "old_uncertain_deliveries": 0,
@@ -146,10 +159,6 @@
     "LotteryChecks VIP stock"
   ],
   "source_backoff": {
-    "LotteryChecks backfill": {
-      "failures": 32,
-      "until": 1796808352553
-    },
     "LotteryChecks Lao/Hanoi": {
       "failures": 38,
       "until": 1796809252568
@@ -169,6 +178,10 @@
     "LotteryChecks VIP stock": {
       "failures": 38,
       "until": 1796809252568
+    },
+    "LotteryChecks backfill": {
+      "failures": 33,
+      "until": 1796810452565
     }
   }
 }
