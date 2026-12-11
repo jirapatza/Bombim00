@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-11T10:35:00.000+07:00",
-  "last_run_date_thai": "11/12/2026 10:35:00",
-  "total_checks": 23811,
+  "last_run_timestamp": "2026-12-11T10:40:00.000+07:00",
+  "last_run_date_thai": "11/12/2026 10:40:00",
+  "total_checks": 23812,
   "last_source_used": "ThaiLottoAPI + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 1 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 21 รายการ ค้างส่ง 1 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 1 รายการ",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 1 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 22 รายการ ค้างส่ง 1 รายการ แหล่งข้อมูลขัดข้อง 22 คำขอ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 1 รายการ",
   "active_sources_count": 2,
   "latest_draw_detected": "11.12.2026",
   "notifications_sent_today": 0,
   "notification_failures": 1,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-11T10:40:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 1 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 22 รายการ ค้างส่ง 1 รายการ แหล่งข้อมูลขัดข้อง 22 คำขอ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 1 รายการ"
+    },
     {
       "timestamp": "2026-12-11T10:35:00.000+07:00",
       "level": "WARNING",
@@ -104,21 +109,149 @@
       "timestamp": "2026-12-11T09:05:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 10 รายการ แหล่งข้อมูลขัดข้อง 19 คำขอ พักแหล่งที่ขัดข้อง 6 รายการ ยังไม่พบผลสด"
-    },
-    {
-      "timestamp": "2026-12-11T09:00:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 10 รายการ พักแหล่งที่ขัดข้อง 6 รายการ ยังไม่พบผลสด"
     }
   ],
   "uncertain_deliveries": 0,
   "checker_mode": "cloudflare",
   "poll_interval_seconds": 300,
   "schedule_alerts_sent_today": 0,
-  "schedule_alert_failures": 21,
+  "schedule_alert_failures": 22,
   "source_checks": {
     "waiting": [],
-    "errors": []
+    "errors": [
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ลาวสามัคคี",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ฮานอยพัฒนา",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ฮานอยอาเซียน",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ฮานอย HD",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "lotterychecks",
+        "lottery": "สลากกินแบ่งรัฐบาล",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks backfill",
+        "lottery": "ลาว VIP",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks backfill",
+        "lottery": "ฮานอย EXTRA",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks stock history",
+        "lottery": "รัสเซีย VIP",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks ลาวพัฒนา",
+        "lottery": "ลาวพัฒนา",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ฮานอย STAR",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ฮานอย TV",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ลาว TV",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ลาว HD",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ลาว STAR",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks VIP stock",
+        "lottery": "ดาวโจนส์ VIP",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks VIP stock",
+        "lottery": "ดาวโจนส์ STAR",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks VIP stock",
+        "lottery": "ดาวโจนส์",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks Lao/Hanoi",
+        "lottery": "ลาว EXTRA",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks VIP stock",
+        "lottery": "นิเคอิเช้า VIP",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks VIP stock",
+        "lottery": "จีนเช้า VIP",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks VIP stock",
+        "lottery": "จีนรอบเช้า",
+        "status": null,
+        "reason": "timeout"
+      },
+      {
+        "source": "LotteryChecks VIP stock",
+        "lottery": "ฮั่งเส็งเช้า VIP",
+        "status": null,
+        "reason": "timeout"
+      }
+    ]
   },
   "active_uncertain_deliveries": 0,
   "old_uncertain_deliveries": 0,
@@ -147,28 +280,28 @@
   ],
   "source_backoff": {
     "LotteryChecks Lao/Hanoi": {
-      "failures": 115,
-      "until": 1796960452615
+      "failures": 116,
+      "until": 1796962252658
     },
     "lotterychecks": {
-      "failures": 115,
-      "until": 1796960452615
+      "failures": 116,
+      "until": 1796962252658
     },
     "LotteryChecks backfill": {
-      "failures": 109,
-      "until": 1796960452615
+      "failures": 110,
+      "until": 1796962252658
     },
     "LotteryChecks stock history": {
-      "failures": 115,
-      "until": 1796960452615
+      "failures": 116,
+      "until": 1796962252658
     },
     "LotteryChecks ลาวพัฒนา": {
-      "failures": 115,
-      "until": 1796960452615
+      "failures": 116,
+      "until": 1796962252658
     },
     "LotteryChecks VIP stock": {
-      "failures": 115,
-      "until": 1796960452615
+      "failures": 116,
+      "until": 1796962252658
     }
   }
 }
