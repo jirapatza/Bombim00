@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-12T21:40:00.000+07:00",
-  "last_run_date_thai": "12/12/2026 21:40:00",
-  "total_checks": 24219,
+  "last_run_timestamp": "2026-12-12T21:45:00.000+07:00",
+  "last_run_date_thai": "12/12/2026 21:45:00",
+  "total_checks": 24220,
   "last_source_used": "ThaiLottoAPI + glo",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 4 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 59 รายการ ค้างส่ง 3 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 3 รายการ",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 4 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 60 รายการ ค้างส่ง 3 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 3 รายการ",
   "active_sources_count": 2,
   "latest_draw_detected": "12.12.2026",
   "notifications_sent_today": 0,
   "notification_failures": 3,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-12T21:45:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 4 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 60 รายการ ค้างส่ง 3 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 3 รายการ"
+    },
     {
       "timestamp": "2026-12-12T21:40:00.000+07:00",
       "level": "WARNING",
@@ -104,18 +109,13 @@
       "timestamp": "2026-12-12T20:10:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 4 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 50 รายการ ค้างส่ง 3 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 3 รายการ"
-    },
-    {
-      "timestamp": "2026-12-12T20:05:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 4 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 50 รายการ ค้างส่ง 3 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 3 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
   "checker_mode": "cloudflare",
   "poll_interval_seconds": 300,
   "schedule_alerts_sent_today": 0,
-  "schedule_alert_failures": 59,
+  "schedule_alert_failures": 60,
   "source_checks": {
     "waiting": [],
     "errors": []
