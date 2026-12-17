@@ -443,11 +443,11 @@
     "closeTimeStr": "15:50 น.",
     "drawDays": "จันทร์ - ศุกร์",
     "status": "announced",
-    "top3": "952",
-    "bottom2": "32",
-    "firstPrize": "952",
-    "date": "15 ธันวาคม 2569",
-    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-15)"
+    "top3": "480",
+    "bottom2": "72",
+    "firstPrize": "480",
+    "date": "16 ธันวาคม 2569",
+    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-16)"
   },
   {
     "id": "thai_stock_evening",
@@ -464,8 +464,8 @@
     "top3": "249",
     "bottom2": "94",
     "firstPrize": "249",
-    "date": "15 ธันวาคม 2569",
-    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-15)"
+    "date": "16 ธันวาคม 2569",
+    "source": "ผลหวย.com (https://xn--t3cmiit.com/stock-lottery)"
   },
   {
     "id": "hanoi_redcross",
@@ -479,10 +479,10 @@
     "closeTimeStr": "16:05 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "936",
-    "bottom2": "96",
-    "firstPrize": "936",
-    "date": "15 ธันวาคม 2569",
+    "top3": "976",
+    "bottom2": "72",
+    "firstPrize": "976",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/hanoi-lottery/redcross)"
   },
   {
@@ -515,10 +515,10 @@
     "closeTimeStr": "16:55 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "128",
-    "bottom2": "59",
-    "firstPrize": "128",
-    "date": "15 ธันวาคม 2569",
+    "top3": "062",
+    "bottom2": "21",
+    "firstPrize": "062",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/stock-lottery)"
   },
   {
@@ -533,10 +533,10 @@
     "closeTimeStr": "17:05 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "684",
-    "bottom2": "29",
-    "firstPrize": "684",
-    "date": "15 ธันวาคม 2569",
+    "top3": "745",
+    "bottom2": "33",
+    "firstPrize": "745",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/hanoi-lottery/union)"
   },
   {
@@ -551,10 +551,10 @@
     "closeTimeStr": "17:05 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "350",
-    "bottom2": "22",
-    "firstPrize": "350",
-    "date": "15 ธันวาคม 2569",
+    "top3": "636",
+    "bottom2": "60",
+    "firstPrize": "636",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/hanoi-lottery/special)"
   },
   {
@@ -569,10 +569,10 @@
     "closeTimeStr": "18:05 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "241",
-    "bottom2": "82",
-    "firstPrize": "241",
-    "date": "15 ธันวาคม 2569",
+    "top3": "379",
+    "bottom2": "41",
+    "firstPrize": "379",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/hanoi-lottery/normal)"
   },
   {
@@ -587,10 +587,10 @@
     "closeTimeStr": "19:05 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "829",
-    "bottom2": "20",
-    "firstPrize": "829",
-    "date": "15 ธันวาคม 2569",
+    "top3": "032",
+    "bottom2": "07",
+    "firstPrize": "032",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/hanoi-lottery/vip)"
   },
   {
@@ -605,10 +605,10 @@
     "closeTimeStr": "19:05 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "205",
-    "bottom2": "01",
-    "firstPrize": "205",
-    "date": "15 ธันวาคม 2569",
+    "top3": "816",
+    "bottom2": "67",
+    "firstPrize": "816",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/hanoi-lottery/develop)"
   },
   {
@@ -623,11 +623,11 @@
     "closeTimeStr": "20:15 น.",
     "drawDays": "จันทร์ - ศุกร์",
     "status": "announced",
-    "top3": "196",
-    "bottom2": "41",
-    "firstPrize": "574196",
-    "date": "15 ธันวาคม 2569",
-    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-15)"
+    "top3": "875",
+    "bottom2": "08",
+    "firstPrize": "100875",
+    "date": "16 ธันวาคม 2569",
+    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-16)"
   },
   {
     "id": "lao_samakki",
@@ -659,10 +659,10 @@
     "closeTimeStr": "20:45 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "365",
-    "bottom2": "20",
-    "firstPrize": "365",
-    "date": "15 ธันวาคม 2569",
+    "top3": "535",
+    "bottom2": "89",
+    "firstPrize": "535",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/lao-lottery/asean)"
   },
   {
@@ -677,10 +677,10 @@
     "closeTimeStr": "21:15 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "447",
-    "bottom2": "84",
-    "firstPrize": "447",
-    "date": "15 ธันวาคม 2569",
+    "top3": "174",
+    "bottom2": "01",
+    "firstPrize": "174",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/lao-lottery/vip)"
   },
   {
@@ -695,10 +695,10 @@
     "closeTimeStr": "21:15 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "438",
-    "bottom2": "94",
-    "firstPrize": "438",
-    "date": "15 ธันวาคม 2569",
+    "top3": "942",
+    "bottom2": "69",
+    "firstPrize": "942",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/lao-lottery/union-vip)"
   },
   {
@@ -731,10 +731,10 @@
     "closeTimeStr": "21:45 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "171",
-    "bottom2": "90",
-    "firstPrize": "171",
-    "date": "15 ธันวาคม 2569",
+    "top3": "767",
+    "bottom2": "26",
+    "firstPrize": "767",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/lao-lottery/star-vip)"
   },
   {
@@ -749,10 +749,10 @@
     "closeTimeStr": "22:05 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "087",
-    "bottom2": "38",
-    "firstPrize": "087",
-    "date": "15 ธันวาคม 2569",
+    "top3": "540",
+    "bottom2": "78",
+    "firstPrize": "540",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/hanoi-lottery/extra)"
   },
   {
@@ -767,11 +767,11 @@
     "closeTimeStr": "22:10 น.",
     "drawDays": "จันทร์ - ศุกร์",
     "status": "announced",
-    "top3": "486",
-    "bottom2": "85",
-    "firstPrize": "486",
-    "date": "15 ธันวาคม 2569",
-    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-15)"
+    "top3": "661",
+    "bottom2": "25",
+    "firstPrize": "661",
+    "date": "16 ธันวาคม 2569",
+    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-16)"
   },
   {
     "id": "germany",
@@ -785,11 +785,11 @@
     "closeTimeStr": "22:10 น.",
     "drawDays": "จันทร์ - ศุกร์",
     "status": "announced",
-    "top3": "177",
-    "bottom2": "55",
-    "firstPrize": "177",
-    "date": "15 ธันวาคม 2569",
-    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-15)"
+    "top3": "337",
+    "bottom2": "40",
+    "firstPrize": "337",
+    "date": "16 ธันวาคม 2569",
+    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-16)"
   },
   {
     "id": "russia",
@@ -839,10 +839,10 @@
     "closeTimeStr": "23:20 น.",
     "drawDays": "ทุกวัน (จันทร์ - อาทิตย์)",
     "status": "announced",
-    "top3": "404",
-    "bottom2": "17",
-    "firstPrize": "404",
-    "date": "15 ธันวาคม 2569",
+    "top3": "923",
+    "bottom2": "45",
+    "firstPrize": "923",
+    "date": "16 ธันวาคม 2569",
     "source": "ผลหวย.com (https://xn--t3cmiit.com/lao-lottery/redcross)"
   },
   {
@@ -911,11 +911,11 @@
     "closeTimeStr": "01:00 น.",
     "drawDays": "จันทร์ - ศุกร์",
     "status": "announced",
-    "top3": "351",
-    "bottom2": "04",
-    "firstPrize": "351",
-    "date": "15 ธันวาคม 2569",
-    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-15)"
+    "top3": "642",
+    "bottom2": "91",
+    "firstPrize": "642",
+    "date": "16 ธันวาคม 2569",
+    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-16)"
   },
   {
     "id": "thai_gov",
@@ -957,7 +957,7 @@
     "bottom2": "33",
     "firstPrize": "625",
     "date": "15 ธันวาคม 2569",
-    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-16)"
+    "source": "ThaiLottoAPI (https://thailottoapi.com/api/results?date=2026-12-17)"
   },
   {
     "id": "baac",
