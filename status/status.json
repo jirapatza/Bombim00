@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-25T23:55:00.000+07:00",
-  "last_run_date_thai": "25/12/2026 23:55:00",
-  "total_checks": 27908,
+  "last_run_timestamp": "2026-12-26T00:00:00.000+07:00",
+  "last_run_date_thai": "26/12/2026 00:00:00",
+  "total_checks": 27909,
   "last_source_used": "ThaiLottoAPI",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 9 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 102 รายการ ค้างส่ง 8 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 8 รายการ",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 1 รายการ พักแหล่งที่ขัดข้อง 6 รายการ ยังไม่พบผลสด",
   "active_sources_count": 1,
   "latest_draw_detected": "25.12.2026",
   "notifications_sent_today": 0,
-  "notification_failures": 8,
+  "notification_failures": 0,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-26T00:00:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 1 รายการ พักแหล่งที่ขัดข้อง 6 รายการ ยังไม่พบผลสด"
+    },
     {
       "timestamp": "2026-12-25T23:55:00.000+07:00",
       "level": "WARNING",
@@ -104,18 +109,13 @@
       "timestamp": "2026-12-25T22:25:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 9 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 93 รายการ ค้างส่ง 8 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 8 รายการ"
-    },
-    {
-      "timestamp": "2026-12-25T22:20:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 9 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 92 รายการ ค้างส่ง 8 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 8 รายการ"
     }
   ],
   "uncertain_deliveries": 0,
   "checker_mode": "cloudflare",
   "poll_interval_seconds": 300,
   "schedule_alerts_sent_today": 0,
-  "schedule_alert_failures": 102,
+  "schedule_alert_failures": 1,
   "source_checks": {
     "waiting": [],
     "errors": []
@@ -126,9 +126,9 @@
     "mode": "shadow",
     "min_sources": 2,
     "verified": 0,
-    "pending": 8,
+    "pending": 0,
     "conflicts": 0,
-    "unmapped": 1
+    "unmapped": 0
   },
   "coda_control": {
     "configured": false,
