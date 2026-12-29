@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-30T03:15:00.000+07:00",
-  "last_run_date_thai": "30/12/2026 03:15:00",
-  "total_checks": 29081,
-  "last_source_used": "ThaiLottoAPI",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 5 รายการ พักแหล่งที่ขัดข้อง 7 รายการ ยังไม่พบผลสด",
-  "active_sources_count": 1,
+  "last_run_timestamp": "2026-12-30T03:20:00.000+07:00",
+  "last_run_date_thai": "30/12/2026 03:20:00",
+  "total_checks": 29082,
+  "last_source_used": "ThaiLottoAPI + glo",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 5 รายการ พักแหล่งที่ขัดข้อง 6 รายการ ยังไม่พบผลสด",
+  "active_sources_count": 2,
   "latest_draw_detected": "29.12.2026",
   "notifications_sent_today": 0,
   "notification_failures": 0,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-30T03:20:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 5 รายการ พักแหล่งที่ขัดข้อง 6 รายการ ยังไม่พบผลสด"
+    },
     {
       "timestamp": "2026-12-30T03:15:00.000+07:00",
       "level": "WARNING",
@@ -104,11 +109,6 @@
       "timestamp": "2026-12-30T01:45:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 5 รายการ พักแหล่งที่ขัดข้อง 7 รายการ ยังไม่พบผลสด"
-    },
-    {
-      "timestamp": "2026-12-30T01:40:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 5 รายการ พักแหล่งที่ขัดข้อง 7 รายการ ยังไม่พบผลสด"
     }
   ],
   "uncertain_deliveries": 0,
@@ -138,7 +138,6 @@
     "last_sync": null
   },
   "degraded_sources": [
-    "glo",
     "LotteryChecks Lao/Hanoi",
     "lotterychecks",
     "LotteryChecks backfill",
@@ -147,10 +146,6 @@
     "LotteryChecks VIP stock"
   ],
   "source_backoff": {
-    "glo": {
-      "failures": 4,
-      "until": 1798575352672
-    },
     "LotteryChecks Lao/Hanoi": {
       "failures": 933,
       "until": 1798576552716
