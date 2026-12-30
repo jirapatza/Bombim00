@@ -1,15 +1,20 @@
 {
   "system_status": "degraded",
-  "last_run_timestamp": "2026-12-30T10:35:00.000+07:00",
-  "last_run_date_thai": "30/12/2026 10:35:00",
-  "total_checks": 29168,
-  "last_source_used": "ThaiLottoAPI",
-  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 1 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 22 รายการ ค้างส่ง 1 รายการ แหล่งข้อมูลขัดข้อง 1 คำขอ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 1 รายการ",
-  "active_sources_count": 1,
+  "last_run_timestamp": "2026-12-30T10:40:00.000+07:00",
+  "last_run_date_thai": "30/12/2026 10:40:00",
+  "total_checks": 29169,
+  "last_source_used": "ThaiLottoAPI + glo",
+  "status_message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 2 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 23 รายการ ค้างส่ง 2 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 2 รายการ",
+  "active_sources_count": 2,
   "latest_draw_detected": "30.12.2026",
   "notifications_sent_today": 0,
-  "notification_failures": 1,
+  "notification_failures": 2,
   "recent_logs": [
+    {
+      "timestamp": "2026-12-30T10:40:00.000+07:00",
+      "level": "WARNING",
+      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 2 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 23 รายการ ค้างส่ง 2 รายการ พักแหล่งที่ขัดข้อง 6 รายการ รอหลักฐานแหล่งที่สอง 2 รายการ"
+    },
     {
       "timestamp": "2026-12-30T10:35:00.000+07:00",
       "level": "WARNING",
@@ -104,28 +109,16 @@
       "timestamp": "2026-12-30T09:05:00.000+07:00",
       "level": "WARNING",
       "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 11 รายการ พักแหล่งที่ขัดข้อง 6 รายการ ยังไม่พบผลสด"
-    },
-    {
-      "timestamp": "2026-12-30T09:00:00.000+07:00",
-      "level": "WARNING",
-      "message": "Cloudflare ตรวจทุก 5 นาที พบผลวันนี้ 0 รายการ ส่งสำเร็จ 0 รายการ ส่งเตือนตามตารางไม่สำเร็จ 11 รายการ แหล่งข้อมูลขัดข้อง 1 คำขอ พักแหล่งที่ขัดข้อง 6 รายการ ยังไม่พบผลสด"
     }
   ],
   "uncertain_deliveries": 0,
   "checker_mode": "cloudflare",
   "poll_interval_seconds": 300,
   "schedule_alerts_sent_today": 0,
-  "schedule_alert_failures": 22,
+  "schedule_alert_failures": 23,
   "source_checks": {
     "waiting": [],
-    "errors": [
-      {
-        "source": "glo",
-        "lottery": "สลากกินแบ่งรัฐบาล",
-        "status": 403,
-        "reason": "http"
-      }
-    ]
+    "errors": []
   },
   "active_uncertain_deliveries": 0,
   "old_uncertain_deliveries": 0,
@@ -133,7 +126,7 @@
     "mode": "shadow",
     "min_sources": 2,
     "verified": 0,
-    "pending": 1,
+    "pending": 2,
     "conflicts": 0,
     "unmapped": 0
   },
@@ -145,7 +138,6 @@
     "last_sync": null
   },
   "degraded_sources": [
-    "glo",
     "LotteryChecks Lao/Hanoi",
     "lotterychecks",
     "LotteryChecks backfill",
@@ -177,10 +169,6 @@
     "LotteryChecks VIP stock": {
       "failures": 946,
       "until": 1798602952624
-    },
-    "glo": {
-      "failures": 1,
-      "until": 0
     }
   }
 }
