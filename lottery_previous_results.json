@@ -1,5 +1,32 @@
 [
   {
+    "ชื่อหวย": "จีนรอบเช้า",
+    "หวย": "china_morning",
+    "หมวดหวย": "foreign_stock",
+    "งวดวันที่": "31.12.2026",
+    "วันที่จัดรูปแบบ": "2026-12-31",
+    "รางวัลที่_1": "370",
+    "เลขบน_3_ตัว": "370",
+    "เลขล่าง_2_ตัว": "52",
+    "เลขท้าย_2_ตัว": "52",
+    "เลขหน้า_3_ตัว": [],
+    "เลขท้าย_3_ตัว": [],
+    "รางวัลข้างเคียงรางวัลที่_1": [],
+    "แหล่งข้อมูล": "👑เฮียฮวด พารวย",
+    "เวลาที่ตรวจพบ": "2026-12-31T03:45:52.609Z",
+    "สถานะการแจ้งเตือน": "failed",
+    "source_family": "thailottoapi",
+    "catalog_id": "china_morning",
+    "verification_status": "waiting_for_evidence",
+    "verification_sources": [
+      "thailottoapi"
+    ],
+    "verification_source_count": 1,
+    "notification_channels": {
+      "browser_push": "failed"
+    }
+  },
+  {
     "ชื่อหวย": "หวยออมสิน",
     "หวย": "gsb",
     "หมวดหวย": "gov_savings",
